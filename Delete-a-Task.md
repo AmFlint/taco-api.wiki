@@ -16,18 +16,27 @@ None.
 ### Request 
 - Request 
 ```bash
-curl -X DELETE http://localhost/boards/1/tasks/5a94426c47845e001c5e47d4
+curl -X DELETE http://localhost/boards/1/tasks/5a9465fccc5ed004f4067972
 ```
 - Response
 ```json
 {
-    "_id": "5a94426c47845e001c5e47d4",
-    "updated_at": "2018-02-26T17:22:52.841Z",
-    "created_at": "2018-02-26T17:22:52.841Z",
-    "title": "As a User, I can add a task to the Product Backlog",
-    "description": "When going to the main interface (board details), I want to be have access to a form in order to submit a Task containing a title, a description of the task and the amount of story points.",
-    "__v": 0,
-    "points": 6
+    "boards": {
+        "1": {
+            "tasks": [
+                {
+                    "_id": "5a9465fccc5ed004f4067972",
+                    "updated_at": "2018-02-26T19:54:36.136Z",
+                    "created_at": "2018-02-26T19:54:36.136Z",
+                    "title": "Create Back-end Endpoint for Subtasks",
+                    "description": "Create action for listing subtasks inside controller, verify parent tasks exist and return the given subtasks with right REST response",
+                    "__v": 0,
+                    "subtasks": [],
+                    "points": 13
+                }
+            ]
+        }
+    }
 }
 ```
 
