@@ -1,4 +1,4 @@
-### Create a post
+### List Subtasks
 
 ### URL
 http://localhost/boards/:boardId/tasks/:taskId/subtasks/
