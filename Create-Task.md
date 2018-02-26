@@ -15,9 +15,9 @@ None.
 
 ### Query Parameters
 
-- `title`: string - The title of the task
-- `description`: string - The description of the task
-- `points`: integer - the number of story points assigned to the task
+- `title`: string | required - The title of the task
+- `description`: string | optional - The description of the task
+- `points`: integer | default 0 - the number of story points assigned to the task
 
 ### Request 
 - Request with Valid Informations
