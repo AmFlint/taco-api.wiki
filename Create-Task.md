@@ -34,11 +34,11 @@ curl -H "Content-Type: application/json" -X POST -d '{"title":"As a User, I can 
                     "__v": 0,
                     "updated_at": "2018-02-26T19:54:36.136Z",
                     "created_at": "2018-02-26T19:54:36.136Z",
-                    "title": "Create Back-end Endpoint for Subtasks",
-                    "description": "Create action for listing subtasks inside controller, verify parent tasks exist and return the given subtasks with right REST response",
+                    "title": "As a User, I can add a task to the Product Backlog",
+                    "description": "When going to the main interface (board details), I want to be have access to a form in order to submit a Task containing a title, a description of the task and the amount of story points.",
                     "_id": "5a9465fccc5ed004f4067972",
                     "subtasks": [],
-                    "points": 13
+                    "points": 6
                 }
             ]
         }
