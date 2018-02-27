@@ -16,8 +16,8 @@ None.
 
 ### Query Parameters
 
-- `title`: string | required - The title of the task
-- `description`: string | optional - The description of the task
+- `title`: string - The title of the task
+- `description`: string - The description of the task
 - `points`: integer | default 0 - the number of story points assigned to the task
 - `status`: string | enum ('pending', 'in progress', 'done') - the status of the task
 
