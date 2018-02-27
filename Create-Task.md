@@ -32,13 +32,14 @@ curl -H "Content-Type: application/json" -X POST -d '{"title":"As a User, I can 
             "tasks": [
                 {
                     "__v": 0,
-                    "updated_at": "2018-02-26T19:54:36.136Z",
-                    "created_at": "2018-02-26T19:54:36.136Z",
+                    "updated_at": "2018-02-27T09:01:41.108Z",
+                    "created_at": "2018-02-27T09:01:41.107Z",
                     "title": "As a User, I can add a task to the Product Backlog",
                     "description": "When going to the main interface (board details), I want to be have access to a form in order to submit a Task containing a title, a description of the task and the amount of story points.",
-                    "_id": "5a9465fccc5ed004f4067972",
+                    "_id": "5a951e7564a83d00c651a286",
                     "subtasks": [],
-                    "points": 6
+                    "status": "pending",
+                    "points": 9
                 }
             ]
         }
